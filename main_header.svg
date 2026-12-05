@@ -1,0 +1,45 @@
+<svg width="1000" height="300" viewBox="0 0 1000 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dynamic Gradient Background -->
+  <rect width="1000" height="300" fill="url(#bg_grad)" />
+  
+  <defs>
+    <linearGradient id="bg_grad" x1="0" y1="0" x2="1000" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#0a0020" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#1e0060" stop-opacity="0.8"/>
+      <stop offset="0.8" stop-color="#0a0025" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Name -->
+  <text x="500" y="140" fill="#c77dff" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="92" font-weight="bold">
+    Donald Se
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" />
+  </text>
+  
+  <!-- Title -->
+  <text x="500" y="195" fill="#00d4ff" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" style="letter-spacing: 2px;">
+    Computer science student  |  IUT de Paris
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+  </text>
+
+  <!-- Animated Sparkles/Stars -->
+  <circle cx="200" cy="80" r="1.5" fill="white">
+    <animate attributeName="opacity" values="0;1;0" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="800" cy="120" r="1" fill="white">
+    <animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="450" cy="60" r="1.2" fill="#c77dff">
+    <animate attributeName="opacity" values="0;1;0" dur="8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Bottom starfield (replaces the wave) -->
+  <circle cx="150" cy="260" r="1.2" fill="white">
+    <animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="850" cy="270" r="1.1" fill="white">
+    <animate attributeName="opacity" values="0;1;0" dur="7.5s" begin="1.5s" repeatCount="indefinite" />
+  </circle>
+</svg>

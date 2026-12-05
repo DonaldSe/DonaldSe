@@ -1,0 +1,46 @@
+<svg width="800" height="480" viewBox="0 0 800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="480" rx="10" fill="#0d1117" opacity="0.95" />
+  <rect width="800" height="35" rx="10" fill="#161b22" />
+  <rect x="0" y="25" width="800" height="10" fill="#161b22" />
+  
+  <!-- Window Buttons -->
+  <circle cx="20" cy="17.5" r="6" fill="#ff5f56" />
+  <circle cx="40" cy="17.5" r="6" fill="#ffbd2e" />
+  <circle cx="60" cy="17.5" r="6" fill="#27c93f" />
+  
+  <text x="400" y="22" fill="#8b949e" text-anchor="middle" font-family="monospace" font-size="14">DonaldSe@dev-machine: ~</text>
+  
+  <style>
+    .command { fill: #00d4ff; font-weight: bold; }
+    .output { fill: #8b949e; }
+    .highlight { fill: #c77dff; }
+    .string { fill: #1DB954; }
+    .text { fill: #e6edf3; font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 14px; }
+    .cursor { fill: #00d4ff; animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  
+  <g class="text">
+    <text x="25" y="70"><tspan class="command">$</tspan> whoami</text>
+    <text x="25" y="90" class="output">&gt; <tspan class="highlight">Donald Se</tspan>, computer science student (BUT Informatique, 3rd year)</text>
+
+    <text x="25" y="130"><tspan class="command">$</tspan> cat /etc/location</text>
+    <text x="25" y="150" class="output">&gt; Île-de-France, France</text>
+
+    <text x="25" y="190"><tspan class="command">$</tspan> cat ~/now</text>
+    <text x="25" y="210" class="output">&gt; BUT3 at <tspan class="highlight">IUT de Paris</tspan>, application development track</text>
+    <text x="25" y="230" class="output">&gt; Next: engineering school on a work-study track (alternance)</text>
+
+    <text x="25" y="270"><tspan class="command">$</tspan> cat ~/history</text>
+    <text x="25" y="290" class="output">&gt; <tspan class="string">2018</tspan>  Mario Survival in Unity (C#), my first real game</text>
+    <text x="25" y="310" class="output">&gt; <tspan class="string">2022</tspan>  Inter-VLAN network simulation in Cisco Packet Tracer</text>
+    <text x="25" y="330" class="output">&gt; <tspan class="string">2026</tspan>  Internship at Sine Qua Non, application development and design</text>
+
+    <text x="25" y="370"><tspan class="command">$</tspan> cat ~/hobbies</text>
+    <text x="25" y="390" class="output">&gt; Piano, 10 years at the conservatory. Chess, about 1500 Elo.</text>
+    <text x="25" y="410" class="output">&gt; Elden Ring, League of Legends, Valorant, Minecraft</text>
+
+    <text x="25" y="450"><tspan class="command">$</tspan></text>
+    <rect x="43" y="438" width="8" height="15" class="cursor" />
+  </g>
+</svg>
