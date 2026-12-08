@@ -8,7 +8,7 @@
 
 <p>
 I'm a third-year computer science student (BUT Informatique) at IUT de Paris, Université Paris Cité.<br/>
-I started programming at 10 with Unity and C#. In 2026 I interned at Sine Qua Non, working on application development and design.<br/>
+I started programming at 10 with Unity and C#. In 2026 working on application development and design.<br/>
 After the BUT, I want to join an engineering school on a work-study track (alternance) and specialize in full-stack development or AI/ML.
 </p>
 
