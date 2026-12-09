@@ -161,10 +161,10 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 | Project | What it does | Built with |
 |:---|:---|:---|
 | [Deep Neuro](https://donaldse.github.io/deep-neuro/) | A feed-forward neural network written from scratch, with backpropagation. One page draws the network and its decision boundary while it trains. The other recognizes digits you draw, and you can correct wrong guesses and retrain it. | JavaScript, HTML, CSS |
-| Transcription-vocal | Live speech-to-text from a microphone. Audio is cut into short chunks and transcribed on the CPU with faster-whisper (small model, int8), then written to a text file. | Python |
+| [Transcription-vocal](https://github.com/DonaldSe/DonaldSe.github.io/releases/latest) | Live speech-to-text from a microphone. Audio is cut into short chunks and transcribed on the CPU with faster-whisper (small model, int8), then written to a text file. | Python |
 | [WorkSchool](https://donaldse.github.io/workschool/) | A study workspace in the browser: rich-text documents, a drawing canvas and a Python runner built on Pyodide in a Web Worker. Everything is saved in localStorage and can be exported as JSON. | TypeScript, Angular |
 
-The links open compiled builds. The source code of these projects is private.
+The links open compiled builds: live demos for the two web apps and a Windows download for the transcription tool. The source code of these projects is private.
 
 <br/>
 
