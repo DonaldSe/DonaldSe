@@ -213,4 +213,6 @@ The links open compiled builds: live demos for the two web apps and a Windows do
 
 <div align="center">
   <a href="#"><img src="./main_footer.svg" width="100%" alt=""/></a>
+
+  <sub>Copyright &copy; 2026 Donald Se. All rights reserved. My project repositories are private, and the published builds carry no licence: copying, reusing or modifying them is not permitted.</sub>
 </div>
