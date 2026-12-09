@@ -166,7 +166,7 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 | [Transcription-vocal](https://github.com/DonaldSe/DonaldSe.github.io/releases/latest) | Live speech-to-text from a microphone. Audio is cut into short chunks and transcribed on the CPU with faster-whisper (small model, int8), then written to a text file. | Python |
 | [WorkSchool](https://donaldse.github.io/workschool/) | A study workspace in the browser: rich-text documents, a drawing canvas and a Python runner built on Pyodide in a Web Worker. Everything is saved in localStorage and can be exported as JSON. | TypeScript, Angular |
 
-The links open compiled builds: live demos for the two web apps and a Windows download for the transcription tool. All three are on **[donaldse.github.io](https://donaldse.github.io)**, with screenshots. The source code of these projects is private.
+The links open compiled builds: live demos for the two web apps and a Windows download for the transcription tool. Seven projects are on **[donaldse.github.io](https://donaldse.github.io)**, with screenshots and school work. The source code of these projects is private.
 
 <br/>
 
