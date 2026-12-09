@@ -12,6 +12,8 @@ I started programming at 10 with Unity and C#. In 2026 I interned at Sine Qua No
 After the BUT, I want to join an engineering school on a work-study track (alternance) and specialize in full-stack development or AI/ML.
 </p>
 
+<a href="https://donaldse.github.io"><img src="https://img.shields.io/badge/Live_demos-donaldse.github.io-00d4ff?style=flat&labelColor=0d1117" height="25" alt="Live demos"/></a>
+&nbsp;
 <a href="https://www.linkedin.com/in/donald-se-ba11b4260/"><img src="https://img.shields.io/badge/LinkedIn-Donald_Se-0a66c2?style=flat&labelColor=0d1117" height="25" alt="LinkedIn"/></a>
 &nbsp;
 <a href="mailto:donaldse175@gmail.com"><img src="https://img.shields.io/badge/Email-contact-c14438?style=flat&logo=gmail&logoColor=white&labelColor=0d1117" height="25" alt="Email"/></a>
@@ -164,7 +166,7 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 | [Transcription-vocal](https://github.com/DonaldSe/DonaldSe.github.io/releases/latest) | Live speech-to-text from a microphone. Audio is cut into short chunks and transcribed on the CPU with faster-whisper (small model, int8), then written to a text file. | Python |
 | [WorkSchool](https://donaldse.github.io/workschool/) | A study workspace in the browser: rich-text documents, a drawing canvas and a Python runner built on Pyodide in a Web Worker. Everything is saved in localStorage and can be exported as JSON. | TypeScript, Angular |
 
-The links open compiled builds: live demos for the two web apps and a Windows download for the transcription tool. The source code of these projects is private.
+The links open compiled builds: live demos for the two web apps and a Windows download for the transcription tool. All three are on **[donaldse.github.io](https://donaldse.github.io)**, with screenshots. The source code of these projects is private.
 
 <br/>
 
