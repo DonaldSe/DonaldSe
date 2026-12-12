@@ -147,6 +147,12 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 <br/><br/>
 
 <a href="https://github.com/DonaldSe">
+  <img src="https://raw.githubusercontent.com/DonaldSe/DonaldSe/output/summary/0-profile-details.svg" width="90%" alt="Contributions over the year"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/DonaldSe">
   <img height="180" src="https://raw.githubusercontent.com/DonaldSe/DonaldSe/output/summary/4-productive-time.svg" alt="Productive time"/>
 </a>
 
