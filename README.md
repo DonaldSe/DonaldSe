@@ -12,6 +12,8 @@ I started programming at 10 with Unity and C#. In 2026 I interned at Sine Qua No
 After the BUT, I want to join an engineering school on a work-study track (alternance) and specialize in full-stack development or AI/ML.
 </p>
 
+<img src="https://img.shields.io/badge/Open_to-apprenticeship_(alternance)-00ff62?style=flat&labelColor=0d1117" height="25" alt="Open to an apprenticeship"/>
+&nbsp;
 <a href="https://donaldse.github.io"><img src="https://img.shields.io/badge/Live_demos-donaldse.github.io-00d4ff?style=flat&labelColor=0d1117" height="25" alt="Live demos"/></a>
 &nbsp;
 <a href="https://www.linkedin.com/in/donald-se-ba11b4260/"><img src="https://img.shields.io/badge/LinkedIn-Donald_Se-0a66c2?style=flat&labelColor=0d1117" height="25" alt="LinkedIn"/></a>
