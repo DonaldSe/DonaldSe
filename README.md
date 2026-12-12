@@ -66,6 +66,10 @@ After the BUT, I want to join an engineering school on a work-study track (alter
   [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0d1117)](https://learn.microsoft.com/dotnet/csharp/)
   [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=0d1117)](https://www.php.net/)
   [![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&labelColor=0d1117)](https://en.wikipedia.org/wiki/SQL)
+  [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=0d1117)](https://go.dev/)
+  [![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=0d1117)](https://www.rust-lang.org/)
+  [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0d1117)](https://www.gnu.org/software/bash/)
+  [![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&labelColor=0d1117)](https://learn.microsoft.com/powershell/)
 </div>
 <br/>
 
@@ -81,6 +85,12 @@ After the BUT, I want to join an engineering school on a work-study track (alter
   <br/>
   [![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white&labelColor=0d1117)](https://www.vmware.com/)
   [![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white&labelColor=0d1117)](https://www.virtualbox.org/)
+  [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117)](https://www.docker.com/)
+  [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=0d1117)](https://kubernetes.io/)
+  [![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white&labelColor=0d1117)](https://developer.hashicorp.com/terraform)
+  [![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white&labelColor=0d1117)](https://www.ansible.com/)
+  [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117)](https://github.com/features/actions)
+  [![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white&labelColor=0d1117)](https://www.proxmox.com/)
   [![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117)](https://www.netacad.com/cisco-packet-tracer)
 </div>
 <br/>
@@ -112,8 +122,6 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 <samp>CURRENTLY LEARNING</samp>
 <br/><br/>
 
-  [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=0d1117)](https://www.docker.com/)
-  [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white&labelColor=0d1117)](https://github.com/features/actions)
   [![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB&labelColor=0d1117)](https://react.dev/)
   [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0d1117)](https://nextjs.org/)
   [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white&labelColor=0d1117)](https://pytorch.org/)
