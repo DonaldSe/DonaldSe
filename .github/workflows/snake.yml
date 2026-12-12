@@ -76,6 +76,23 @@ jobs:
         if: always()
         run: if [ -d profile-summary-card-output/tokyonight ]; then cp -r profile-summary-card-output/tokyonight dist/summary; fi
 
+      # Un generateur en panne ecrit une carte d'erreur au lieu d'echouer : sans
+      # ce controle, le profil afficherait "Something went wrong" sans prevenir.
+      - name: Check the generated cards
+        run: |
+          echo "Fichiers produits :"
+          ls -la dist/
+          manquants=""
+          for f in github-contribution-grid-snake-dark.svg; do
+            [ -s "dist/$f" ] || manquants="$manquants $f"
+          done
+          casses=$(grep -rlE 'Something went wrong|Maximum retries exceeded|rate limit' dist/ || true)
+          if [ -n "$manquants" ] || [ -n "$casses" ]; then
+            echo "::error::images manquantes :$manquants / cartes en erreur : $casses"
+            exit 1
+          fi
+          echo "Toutes les images generees sont exploitables."
+
       # Push everything to the output branch
       - name: Push to output branch
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
