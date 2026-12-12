@@ -1,0 +1,14 @@
+version: 2
+
+# Les actions sont figees sur un commit precis : sans cela une etiquette comme
+# @v4 peut etre deplacee par son auteur vers du code qui ecrirait dans ce depot.
+# Dependabot ouvre une pull request quand une version plus recente sort.
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+    labels:
+      - dependencies
