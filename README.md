@@ -139,12 +139,17 @@ After the BUT, I want to join an engineering school on a work-study track (alter
 
 <br/>
 
+<!-- Les cartes stats.svg et top-langs.svg ne comptent que les 7 repos publics :
+     182 commits au lieu de 4,85 k, et JavaScript en tete alors que le gros du code
+     est en Shell, Python et TypeScript. Elles reviennent des que le secret
+     STATS_TOKEN existe (voir MIGRATION.md).
 <a href="https://github.com/DonaldSe">
   <img height="180" src="https://raw.githubusercontent.com/DonaldSe/DonaldSe/output/stats.svg" alt="GitHub stats"/>
 </a>
 <a href="https://github.com/DonaldSe">
   <img height="180" src="https://raw.githubusercontent.com/DonaldSe/DonaldSe/output/top-langs.svg" alt="Top languages"/>
 </a>
+-->
 
 <br/><br/>
 
