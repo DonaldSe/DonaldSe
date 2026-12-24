@@ -1,0 +1,104 @@
+name: Generate Profile Assets
+
+on:
+  schedule:
+    - cron: "0 */24 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Snake animation
+      - name: Generate snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      # 3D isometric contribution graph
+      - name: Generate 3D contrib
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # 0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Move 3D contrib into dist
+        run: |
+          mkdir -p dist
+          if [ -d profile-3d-contrib ]; then
+            cp -r profile-3d-contrib dist/profile-3d-contrib
+          fi
+          ls -la dist/
+
+      # Stats cards. STATS_TOKEN (classic token with repo and read:user) adds private repos;
+      # without it the cards count public data only. A failing card must not block the snake.
+      - name: Generate stats card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7c3aed&text_color=e6edf3&ring_color=ff0050
+          path: dist/stats.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=e6edf3&hide=html,css
+          path: dist/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate summary cards
+        continue-on-error: true
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: tokyonight
+          TIME_ZONE: Europe/Paris
+          AUTO_PUSH: false
+
+      # Some cards need read:user (only STATS_TOKEN has it): keep whatever was generated
+      - name: Copy summary cards into dist
+        if: always()
+        run: if [ -d profile-summary-card-output/tokyonight ]; then cp -r profile-summary-card-output/tokyonight dist/summary; fi
+
+      # Un generateur en panne ecrit une carte d'erreur au lieu d'echouer : sans
+      # ce controle, le profil afficherait "Something went wrong" sans prevenir.
+      - name: Check the generated cards
+        run: |
+          echo "Fichiers produits :"
+          ls -la dist/
+          manquants=""
+          for f in github-contribution-grid-snake-dark.svg profile-3d-contrib/profile-night-rainbow.svg; do
+            [ -s "dist/$f" ] || manquants="$manquants $f"
+          done
+          casses=$(grep -rlE 'Something went wrong|Maximum retries exceeded|rate limit' dist/ || true)
+          if [ -n "$manquants" ] || [ -n "$casses" ]; then
+            echo "::error::images manquantes :$manquants / cartes en erreur : $casses"
+            exit 1
+          fi
+          echo "Toutes les images generees sont exploitables."
+
+      # Push everything to the output branch
+      - name: Push to output branch
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          keep_files: false
+          force_orphan: true

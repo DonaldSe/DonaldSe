@@ -1,0 +1,23 @@
+<svg width="1000" height="120" viewBox="0 0 1000 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Consolidated single-layer footer wave -->
+  <path d="M0 50C150 100 350 0 500 50C650 100 850 0 1000 50V120H0V50Z" fill="url(#footer_main_grad)">
+    <animate 
+      attributeName="d" 
+      values="M0 50C150 100 350 0 500 50C650 100 850 0 1000 50V120H0V50Z;
+              M0 50C120 10 320 90 520 40C720 0 920 110 1000 50V120H0V50Z;
+              M0 50C180 60 380 40 580 60C780 100 940 30 1000 50V120H0V50Z;
+              M0 50C150 100 350 0 500 50C650 100 850 0 1000 50V120H0V50Z" 
+      dur="15s" 
+      repeatCount="indefinite" />
+  </path>
+  
+  <defs>
+    <linearGradient id="footer_main_grad" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e0060" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#1e0060" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#1e0060" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+</svg>
